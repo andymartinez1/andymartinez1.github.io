@@ -3,10 +3,11 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://andymartinez1.github.io/react-portfolio",
+  "homepage": "https://andymartinez1.com/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "postbuild": "node scripts/pages.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
