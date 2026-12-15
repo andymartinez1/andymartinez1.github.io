@@ -11,20 +11,17 @@ import Projects from './pages/Projects.jsx';
 
 export default function App() {
   return (
-    <BrowserRouter basename="/react-portfolio/">
-      <div className="fixed-background" aria-hidden="true" />
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollToTopLink />
       <Navbar />
-      <main className="main">
-        <div className="content">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/education" element={<Education />} />
-            <Route path="/projects" element={<Projects />} />
-            <Route path="*" element={<NoPage />} />
-          </Routes>
-        </div>
+      <main className="wrap">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/education" element={<Education />} />
+          <Route path="/projects" element={<Projects />} />
+          <Route path="*" element={<NoPage />} />
+        </Routes>
       </main>
       <ScrollToTopButton />
       <Footer />

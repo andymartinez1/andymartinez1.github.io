@@ -1,75 +1,33 @@
 .footer {
-    width: 100%;
-    margin-top: auto;
-    border-top: 1px solid rgba(250, 250, 250, 0.15);
-    background: rgba(18, 18, 18, 0.75);
-    backdrop-filter: blur(10px);
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 14px;
 }
-
-.footer-content {
-    max-width: 90vw;
-    margin: 0 auto;
-    padding: 1.1rem 1rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-}
-
-.footer-credit {
-    margin: 0;
-    font-size: 0.95rem;
-    color: var(--color-white);
-    letter-spacing: 0.01em;
-}
-
-.footer-links {
-    display: flex;
-    align-items: center;
-    gap: 0.65rem;
-}
-
-.footer-links-label {
-    margin: 0;
-    color: var(--color-white);
-    font-size: 0.95rem;
-    opacity: 0.85;
-}
-
+.footer-content,
+.footer-links,
 .footer-links a {
-    color: var(--color-white);
-    padding: 0.35rem 0.75rem;
-    border-radius: 999px;
-    border: 1px solid rgba(247, 146, 74, 0.35);
-    background: rgba(247, 146, 74, 0.08);
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
-
-.footer-links a:hover {
-    border-color: rgba(247, 146, 74, 0.7);
-    background: rgba(247, 146, 74, 0.2);
-    transform: translateY(-1px);
+.footer-content {
+  width: var(--width);
+  margin: auto;
+  justify-content: space-between;
+  padding: 32px 0;
+  flex-wrap: wrap;
 }
-
-.footer-links a:focus-visible {
-    outline: 2px solid var(--color-orange);
-    outline-offset: 2px;
+.footer-links {
+  gap: 20px;
 }
-
-@media screen and (max-width: 850px) {
-    .footer-content {
-        flex-direction: column;
-        justify-content: center;
-        text-align: center;
-        gap: 0.75rem;
-    }
-
-    .footer-links {
-        flex-wrap: wrap;
-        justify-content: center;
-    }
+.footer-links-label {
+  color: white;
+}
+@media (max-width: 680px) {
+  .footer-content {
+    flex-direction: column;
+  }
+  .footer-links-label {
+    display: none;
+  }
 }
