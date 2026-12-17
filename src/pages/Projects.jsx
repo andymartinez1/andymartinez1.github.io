@@ -28,7 +28,7 @@ const projects = [
     image: wardrobe,
     description:
       'Build a visual catalog of your wardrobe. Upload photos, edit item details, and browse your collection.',
-    tags: ['Blazor', '.NET 10', 'EF Core', 'SQL Server'],
+    tags: ['Blazor', '.NET 11', 'EF Core', 'SQL Server'],
   },
 ];
 const github = 'https://github.com/andymartinez1';
